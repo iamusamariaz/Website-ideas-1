@@ -1,0 +1,1448 @@
+<!DOCTYPE html><html lang="nl-BE" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dak Schouw Vriendt — Snel &amp; Veilig Schoorsteenvegen in België</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C2410C',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDE8',
+        'on-primary-container': '#5D1800',
+        'royal': '#1A3673',
+        'on-royal': '#FFFFFF',
+        'sky': '#0284C7',
+        'on-sky': '#131313',
+        'sky-container': '#E7F2FF',
+        'on-sky-container': '#003351',
+        'ember': '#E07A2B',
+        'on-ember': '#131B2E',
+        'ember-container': '#FFEDE8',
+        'on-ember-container': '#5D1800',
+        'ink': '#102452',
+        'on-ink': '#F8FAFC',
+        'ink-surface': '#1A3673',
+        'on-ink-surface': '#E7F2FF',
+        'ink-muted': '#B2C5FF',
+        'surface': '#F8FAFC',
+        'on-surface': '#0F172A',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#E2E8F0',
+        'surface-container-high': '#CBD5E1',
+        'on-surface-variant': '#3F465C',
+        'outline': '#6F778E',
+        'outline-variant': '#CBD5E1',
+        'success': '#1B6E3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#E4F5EA',
+        'on-success-container': '#0E3F20',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bricolage Grotesque"', 'sans-serif'],
+        'headline': ['"Bricolage Grotesque"', 'sans-serif'],
+        'title': ['"Figtree"', 'sans-serif'],
+        'body': ['"Figtree"', 'sans-serif'],
+        'label': ['"Figtree"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&amp;family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Permitted shimmer animation strictly for Hero CTA & Final CTA Banner */
+    @keyframes cta-shimmer {
+      0% { transform: translateX(-120%) skewX(-18deg); }
+      100% { transform: translateX(220%) skewX(-18deg); }
+    }
+    .btn-shimmer {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-shimmer > * {
+      position: relative;
+      z-index: 1;
+    }
+    .btn-shimmer::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      width: 45%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.08), transparent);
+      transform: translateX(-120%) skewX(-18deg);
+      animation: cta-shimmer 4.5s ease-in-out infinite;
+      pointer-events: none;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .btn-shimmer::after { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-sky-container selection:text-on-sky-container pb-20 md:pb-0">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- SECTION 01: Topbar (Pulsating dot on left + Trustpilot 4,9 uit 214 reviews on right) -->
+    <div class="bg-ink text-on-ink py-2.5 px-gutter-md lg:px-gutter-lg border-b border-ink-surface">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+        <!-- Left: Pulsating dot + Beschikbaar in uw locatie -->
+        <div class="flex items-center gap-gutter-sm">
+          <span class="relative flex h-2.5 w-2.5 shrink-0" aria-hidden="true">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-success opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-success"></span>
+          </span>
+          <span class="font-label text-label-md text-on-ink" data-design-text-token="label-md">Beschikbaar in uw locatie</span>
+        </div>
+
+        <!-- Right: 5 stars + 4,9 uit 214 Trustpilot reviews -->
+        <div class="flex items-center gap-gutter-sm">
+          <div class="flex items-center text-ember" aria-label="5 van 5 sterren">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+          </div>
+          <span class="font-label text-label-md text-on-ink tabular-nums" data-design-text-token="label-md">4,9 uit 214 Trustpilot reviews</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 02: Sticky Navigation -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+          <span class="w-10 h-10 rounded bg-royal text-on-royal flex items-center justify-center">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">roofing</span>
+          </span>
+          <span class="flex flex-col">
+            <span class="font-headline text-title-lg text-on-surface leading-none" data-design-text-token="title-lg">Dak Schouw Vriendt</span>
+            <span class="font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Dak &amp; Schoorsteen</span>
+          </span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Hoofdnavigatie" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#" class="font-label text-label-md text-royal hover:text-primary transition-colors duration-state-change" data-design-text-token="label-md">Home</a>
+
+          <!-- Dakwerken Dropdown -->
+          <div class="relative group">
+            <button type="button" class="inline-flex items-center gap-1 font-label text-label-md text-on-surface hover:text-primary py-2 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+              <span data-design-text-token="label-md">Dakwerken</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+            </button>
+            <div class="hidden group-hover:block group-focus-within:block absolute left-0 top-full pt-1 w-56 z-40">
+              <div class="bg-surface border border-outline-variant rounded-md shadow-lg py-2 flex flex-col">
+                <a href="#over-ons" class="px-gutter-md py-2.5 font-body text-body-sm text-on-surface hover:bg-surface-container-low hover:text-primary">Daklekkage</a>
+                <a href="#over-ons" class="px-gutter-md py-2.5 font-body text-body-sm text-on-surface hover:bg-surface-container-low hover:text-primary">Dak vernieuwen</a>
+                <a href="#over-ons" class="px-gutter-md py-2.5 font-body text-body-sm text-on-surface hover:bg-surface-container-low hover:text-primary">Dakisoleren</a>
+                <a href="#over-ons" class="px-gutter-md py-2.5 font-body text-body-sm text-on-surface hover:bg-surface-container-low hover:text-primary">Dakgoot lekkage</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Schoorsteen Dropdown -->
+          <div class="relative group">
+            <button type="button" class="inline-flex items-center gap-1 font-label text-label-md text-on-surface hover:text-primary py-2 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+              <span data-design-text-token="label-md">Schoorsteen</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+            </button>
+            <div class="hidden group-hover:block group-focus-within:block absolute left-0 top-full pt-1 w-64 z-40">
+              <div class="bg-surface border border-outline-variant rounded-md shadow-lg py-2 flex flex-col">
+                <a href="#tarieven" class="px-gutter-md py-2.5 font-body text-body-sm text-on-surface hover:bg-surface-container-low hover:text-primary font-semibold">Schoorsteenvegen</a>
+                <a href="#diagnose" class="px-gutter-md py-2.5 font-body text-body-sm text-on-surface hover:bg-surface-container-low hover:text-primary">Wanneer is uw schoorsteen onveilig?</a>
+                <a href="#over-ons" class="px-gutter-md py-2.5 font-body text-body-sm text-on-surface hover:bg-surface-container-low hover:text-primary">Schoorsteen voegen</a>
+                <a href="#over-ons" class="px-gutter-md py-2.5 font-body text-body-sm text-on-surface hover:bg-surface-container-low hover:text-primary">Flexim Dakmortel</a>
+                <a href="#over-ons" class="px-gutter-md py-2.5 font-body text-body-sm text-on-surface hover:bg-surface-container-low hover:text-primary">Impregneren schoorsteen en/of dak</a>
+              </div>
+            </div>
+          </div>
+
+          <a href="#tarieven" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change" data-design-text-token="label-md">Tarieven</a>
+          <a href="#reviews" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change" data-design-text-token="label-md">Reviews</a>
+          <a href="#over-ons" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change" data-design-text-token="label-md">Over ons</a>
+          <a href="#footer-contact" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change" data-design-text-token="label-md">Contact</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="openQuoteModal(&#39;Schoorsteenvegen&#39;)" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary font-label text-label-md hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-md">Afspraak maken</span>
+          </button>
+
+          <button type="button" onclick="document.getElementById(&#39;mobile-nav-drawer&#39;).showModal()" aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded bg-surface-container-low border border-outline-variant text-on-surface hover:bg-surface-container">
+            <span class="material-symbols-outlined text-[24px]">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- SECTION 03: Full-Bleed Hero with Directional Dark-to-Light Overlay & Minimal Lead Form -->
+      <section class="relative overflow-hidden bg-ink border-b border-ink-surface">
+        <!-- Background Image: Men Cleaning Chimney -->
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMhuxY7zV9iXQD2_iPyxgJwCXbu0Hc2_w_HU_3uLcC_mlbp1DWM7_l8HQpA01AJwuyZuJTU4xu-NKHrZzwTVgub-YFqg9PbJc8wbEzODODGHYyVCNwGtS4lgL8dYJlLDuHZhplZ_OUzLiHt1KpK0dboUKdG2ztQFt7O8RV1BOW2rceJn6DAM4MCiv1edulyBQd4nq7Nj2nT-jC3ylqoYDn_cphGmOFK7nSB9j86BmnnmZ3XvyPz2e1oNd1IUtmQYW3bA" alt="Belgische vakmensen reinigen een schoorsteen op een pannendak" class="absolute inset-0 w-full h-full object-cover object-center">
+        <!-- Directional Overlay: Darker on left side, slightly lighter on right side -->
+        <div aria-hidden="true" class="absolute inset-0" style="background: linear-gradient(90deg, rgba(16, 36, 82, 0.95) 0%, rgba(16, 36, 82, 0.88) 58%, rgba(16, 36, 82, 0.56) 100%);"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-12 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Left Column: Value Proposition -->
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg text-on-ink">
+            <span class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded bg-sky-container text-on-sky-container font-label text-label-sm" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">verified</span>
+              <span>Ervaren vakmensen voor dak- en schoorsteenwerken</span>
+            </span>
+
+            <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-on-ink text-balance" data-design-text-token="display-lg">
+              Schoorsteen laten vegen? Voorkom gevaar en bescherm uw woning.
+            </h1>
+
+            <p class="font-body text-body-lg text-on-ink max-w-prose text-pretty" data-design-text-token="body-lg">
+              Laat uw schoorsteen professioneel reinigen en ontvang, indien van toepassing, een officieel veegattest voor uw verzekering.
+            </p>
+
+            <!-- 3 Trust Points -->
+            <ul class="flex flex-col gap-gutter-sm">
+              <li class="flex items-center gap-gutter-sm font-body text-body-md text-on-ink" data-design-text-token="body-md">
+                <span class="material-symbols-outlined text-ember text-[20px] shrink-0" aria-hidden="true">check_circle</span>
+                <span>Officieel veegattest waar van toepassing.</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm font-body text-body-md text-on-ink" data-design-text-token="body-md">
+                <span class="material-symbols-outlined text-ember text-[20px] shrink-0" aria-hidden="true">check_circle</span>
+                <span>Proper gewerkt, zonder onnodige roetoverlast.</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm font-body text-body-md text-on-ink" data-design-text-token="body-md">
+                <span class="material-symbols-outlined text-ember text-[20px] shrink-0" aria-hidden="true">check_circle</span>
+                <span>Ervaren vakmensen uit uw regio.</span>
+              </li>
+            </ul>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-1">
+              <div class="flex items-center gap-2 px-gutter-md py-2.5 rounded bg-ink-surface border border-ink-muted/30">
+                <span class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">Schoorsteenvegen</span>
+                <span class="font-headline text-headline-sm text-on-ink tabular-nums" data-design-text-token="headline-sm">va. € 75</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs">
+                <div class="flex items-center text-ember" aria-hidden="true">
+                  <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </div>
+                <span class="font-label text-label-md text-on-ink tabular-nums" data-design-text-token="label-md">4,9 / 5 · 214 Trustpilot reviews</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Minimal High-Converting Hero Form with 3 Selectable Services + Icons -->
+          <div class="lg:col-span-5">
+            <form onsubmit="submitHeroQuickForm(event)" class="bg-surface text-on-surface rounded-lg border border-outline-variant shadow-2xl p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-1">
+                <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Plan uw afspraak in 30 seconden</h2>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Kies uw gewenste dienst en ontvang meteen uw voorstel.</p>
+              </div>
+
+              <!-- 3 Main Services with Icons -->
+              <div class="flex flex-col gap-gutter-sm" role="radiogroup" aria-label="Kies uw dienst">
+                <button type="button" data-hero-service="Schoorsteenvegen" onclick="selectHeroService(&#39;Schoorsteenvegen&#39;)" class="hero-svc-btn w-full text-left p-3.5 rounded-md border-2 border-royal bg-sky-container flex items-center justify-between gap-gutter-sm transition-colors duration-state-change">
+                  <span class="flex items-center gap-gutter-sm min-w-0">
+                    <span class="w-9 h-9 rounded bg-royal text-on-royal flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fireplace</span>
+                    </span>
+                    <span class="flex flex-col">
+                      <span class="font-title text-title-md text-on-surface leading-tight">Schoorsteenvegen</span>
+                      <span class="font-body text-body-sm text-on-surface-variant">Volledige veegbeurt &amp; attest</span>
+                    </span>
+                  </span>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums shrink-0">va. € 75</span>
+                </button>
+
+                <button type="button" data-hero-service="Vegen + Inspectie" onclick="selectHeroService(&#39;Vegen + Inspectie&#39;)" class="hero-svc-btn w-full text-left p-3.5 rounded-md border border-outline-variant bg-surface-container-low hover:border-royal flex items-center justify-between gap-gutter-sm transition-colors duration-state-change">
+                  <span class="flex items-center gap-gutter-sm min-w-0">
+                    <span class="w-9 h-9 rounded bg-surface border border-outline-variant text-royal flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fact_check</span>
+                    </span>
+                    <span class="flex flex-col">
+                      <span class="font-title text-title-md text-on-surface leading-tight">Vegen + Inspectie</span>
+                      <span class="font-body text-body-sm text-on-surface-variant">Veegbeurt &amp; controle rookkanaal</span>
+                    </span>
+                  </span>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums shrink-0">va. € 200</span>
+                </button>
+
+                <button type="button" data-hero-service="Vegen + Inspectie + Goten" onclick="selectHeroService(&#39;Vegen + Inspectie + Goten&#39;)" class="hero-svc-btn w-full text-left p-3.5 rounded-md border border-outline-variant bg-surface-container-low hover:border-royal flex items-center justify-between gap-gutter-sm transition-colors duration-state-change">
+                  <span class="flex items-center gap-gutter-sm min-w-0">
+                    <span class="w-9 h-9 rounded bg-surface border border-outline-variant text-royal flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-[20px]" aria-hidden="true">roofing</span>
+                    </span>
+                    <span class="flex flex-col">
+                      <span class="font-title text-title-md text-on-surface leading-tight">Vegen + Inspectie + Goten</span>
+                      <span class="font-body text-body-sm text-on-surface-variant">Compleet schouw- &amp; gootonderhoud</span>
+                    </span>
+                  </span>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums shrink-0">va. € 245</span>
+                </button>
+              </div>
+
+              <!-- Minimal Inputs -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                <div class="sm:col-span-1">
+                  <label for="hero-postcode" class="block font-label text-label-sm text-on-surface mb-1">Postcode *</label>
+                  <input id="hero-postcode" type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" required placeholder="bv. 9000" class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-body-md focus:border-royal focus:ring-royal">
+                </div>
+                <div class="sm:col-span-2">
+                  <label for="hero-email" class="block font-label text-label-sm text-on-surface mb-1">E-mailadres *</label>
+                  <input id="hero-email" type="email" required placeholder="jan@voorbeeld.be" class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-body-md focus:border-royal focus:ring-royal">
+                </div>
+              </div>
+
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="btn-shimmer w-full inline-flex items-center justify-center gap-gutter-sm px-6 py-4 rounded bg-primary text-on-primary font-label text-label-lg shadow-sm hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">calendar_month</span>
+                <span data-design-text-token="label-lg">DIRECT AFSPRAAK MAKEN</span>
+              </button>
+
+              <p class="font-body text-body-sm text-on-surface-variant text-center" data-design-text-token="body-sm">
+                Proper gewerkt · Duidelijke factuur · Heel Vlaanderen &amp; Brussel
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 04: Modern Trust Bar -->
+      <section aria-label="Waarom kiezen voor Dak Schouw Vriendt" class="bg-surface border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md lg:gap-0 lg:divide-x lg:divide-outline-variant">
+          <div class="flex items-center gap-gutter-md lg:pr-gutter-lg">
+            <span class="w-12 h-12 rounded-md bg-sky-container text-royal flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">verified_user</span>
+            </span>
+            <div>
+              <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Veegattest</p>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Waar van toepassing</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-md lg:px-gutter-lg">
+            <span class="w-12 h-12 rounded-md bg-sky-container text-royal flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">schedule</span>
+            </span>
+            <div>
+              <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Vlotte afspraakplanning</p>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Snel ingepland in uw regio</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-md lg:px-gutter-lg">
+            <span class="w-12 h-12 rounded-md bg-sky-container text-royal flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">cleaning_services</span>
+            </span>
+            <div>
+              <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Proper gewerkt</p>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Werkzone zorgvuldig afgedekt</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-md lg:pl-gutter-lg">
+            <span class="w-12 h-12 rounded-md bg-sky-container text-royal flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">receipt_long</span>
+            </span>
+            <div>
+              <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Duidelijke factuur</p>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Transparante tarieven</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 05: Danger & Warning Section (Asymmetric Royal Blue Split) -->
+      <section class="bg-ink text-on-ink py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Left Sticky Intro Column -->
+          <div class="lg:col-span-5 flex flex-col items-start gap-gutter-lg">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-ink-surface border border-ink-muted/25 font-label text-label-sm text-on-ink" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[16px] text-ember" aria-hidden="true">shield</span>
+              <span>Veiligheid &amp; Preventie</span>
+            </span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-ink text-balance" data-design-text-token="headline-lg">
+              Waarom u het reinigen van uw schoorsteen niet mag uitstellen
+            </h2>
+            <p class="font-body text-body-lg text-ink-muted text-pretty" data-design-text-token="body-lg">
+              Een vervuilde schoorsteen kan ernstige risico&#39;s veroorzaken. Regelmatig onderhoud helpt problemen tijdig te herkennen en uw woning beter te beschermen.
+            </p>
+            <button type="button" onclick="openQuoteModal(&#39;Schoorsteenvegen&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-4 rounded bg-primary text-on-primary font-label text-label-lg hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-ink">
+              <span data-design-text-token="label-lg">Laat uw schoorsteen tijdig controleren</span>
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+
+          <!-- Right Stacked Risk Rows -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <article class="bg-ink-surface border border-ink-muted/20 rounded-lg p-gutter-lg flex flex-col sm:flex-row items-start gap-gutter-md">
+              <span class="w-12 h-12 rounded-md bg-ink text-ember flex items-center justify-center shrink-0 border border-ink-muted/20">
+                <span class="material-symbols-outlined text-[26px]" aria-hidden="true">local_fire_department</span>
+              </span>
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-headline-sm text-on-ink" data-design-text-token="headline-sm">1. Schoorsteenbrand</h3>
+                <p class="font-body text-body-md text-on-ink-surface text-pretty" data-design-text-token="body-md">
+                  Teer, roet en creosoot kunnen zich ophopen in het rookkanaal. Deze afzettingen kunnen brandgevaar veroorzaken.
+                </p>
+              </div>
+            </article>
+
+            <article class="bg-ink-surface border border-ink-muted/20 rounded-lg p-gutter-lg flex flex-col sm:flex-row items-start gap-gutter-md">
+              <span class="w-12 h-12 rounded-md bg-ink text-ember flex items-center justify-center shrink-0 border border-ink-muted/20">
+                <span class="material-symbols-outlined text-[26px]" aria-hidden="true">air</span>
+              </span>
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-headline-sm text-on-ink" data-design-text-token="headline-sm">2. Koolmonoxide (CO)</h3>
+                <p class="font-body text-body-md text-on-ink-surface text-pretty" data-design-text-token="body-md">
+                  Een slecht werkende rookafvoer kan bijdragen aan gevaarlijke situaties met koolmonoxide. CO is kleurloos en geurloos.
+                </p>
+              </div>
+            </article>
+
+            <article class="bg-ink-surface border border-ink-muted/20 rounded-lg p-gutter-lg flex flex-col sm:flex-row items-start gap-gutter-md">
+              <span class="w-12 h-12 rounded-md bg-ink text-ember flex items-center justify-center shrink-0 border border-ink-muted/20">
+                <span class="material-symbols-outlined text-[26px]" aria-hidden="true">description</span>
+              </span>
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-headline-sm text-on-ink" data-design-text-token="headline-sm">3. Problemen met uw verzekering</h3>
+                <p class="font-body text-body-md text-on-ink-surface text-pretty" data-design-text-token="body-md">
+                  Bij schade kan uw verzekeraar vragen naar onderhoudsbewijzen en een geldig veegattest, afhankelijk van uw polisvoorwaarden.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 06: Warning Signs / Diagnostics (2-Column Split Checklist) -->
+      <section id="diagnose" class="py-16 lg:py-24 bg-surface border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Left Column: Heading, Urgent Safety Alert & CTA -->
+          <div class="lg:col-span-5 flex flex-col items-start gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-sky-container text-on-sky-container font-label text-label-sm w-fit" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">search_check</span>
+                <span>Snelle zelfcontrole</span>
+              </span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                Wanneer is uw schoorsteen aan een onderhoudsbeurt toe?
+              </h2>
+              <p class="font-body text-body-lg text-on-surface-variant" data-design-text-token="body-lg">
+                Herken tijdig deze vijf signalen van een vervuild of verstopt rookkanaal.
+              </p>
+            </div>
+
+            <!-- Immediate Safety Notice -->
+            <div role="alert" class="bg-error-container text-on-error-container border border-error rounded-lg p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-[24px] shrink-0 mt-0.5" aria-hidden="true">warning</span>
+              <p class="font-body text-body-sm" data-design-text-token="body-sm">
+                <strong>Acuut gevaar?</strong> Slaat er plots rook binnen of vermoedt u koolmonoxide (CO)? Doof het vuur onmiddellijk, verlucht de ruimte, verlaat de woning en bel 112 vóór u onderhoud inplant.
+              </p>
+            </div>
+
+            <button type="button" onclick="openQuoteModal(&#39;Schoorsteenvegen&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-4 rounded bg-primary text-on-primary font-label text-label-lg hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
+              <span data-design-text-token="label-lg">Plan uw schoorsteenveegbeurt</span>
+            </button>
+          </div>
+
+          <!-- Right Column: 5 Diagnostic Sign Rows -->
+          <div class="lg:col-span-7 bg-surface-container-low border border-outline-variant rounded-lg divide-y divide-outline-variant overflow-hidden">
+            <div class="p-gutter-lg flex items-start gap-gutter-md">
+              <span class="w-10 h-10 rounded bg-warning-container text-on-warning-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">smoking_rooms</span>
+              </span>
+              <div class="flex flex-col gap-0.5">
+                <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Rook slaat terug in uw woonkamer</p>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Bij het aansteken of stoken blijft rook hangen of trekt deze de kamer in.</p>
+              </div>
+            </div>
+
+            <div class="p-gutter-lg flex items-start gap-gutter-md">
+              <span class="w-10 h-10 rounded bg-warning-container text-on-warning-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">airwave</span>
+              </span>
+              <div class="flex flex-col gap-0.5">
+                <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Uw schoorsteen trekt merkbaar minder goed</p>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Het vuur brandt trager of dooft sneller door een vernauwd rookkanaal.</p>
+              </div>
+            </div>
+
+            <div class="p-gutter-lg flex items-start gap-gutter-md">
+              <span class="w-10 h-10 rounded bg-warning-container text-on-warning-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">water_damage</span>
+              </span>
+              <div class="flex flex-col gap-0.5">
+                <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Zwarte roetplekken of vocht op de schouw</p>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Zichtbare aanslag, geurhinder of vochtkringen rond de schoorsteenmantel.</p>
+              </div>
+            </div>
+
+            <div class="p-gutter-lg flex items-start gap-gutter-md">
+              <span class="w-10 h-10 rounded bg-warning-container text-on-warning-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">event_busy</span>
+              </span>
+              <div class="flex flex-col gap-0.5">
+                <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Langer dan 12 maanden sinds de laatste veegbeurt</p>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Jaarlijks onderhoud is de norm voor veilig stoken en verzekeringsdekking.</p>
+              </div>
+            </div>
+
+            <div class="p-gutter-lg flex items-start gap-gutter-md">
+              <span class="w-10 h-10 rounded bg-warning-container text-on-warning-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">nest_cam_outdoor</span>
+              </span>
+              <div class="flex flex-col gap-0.5">
+                <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Mogelijk vogelnest of vuil in het rookkanaal</p>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Takjes, bladeren of gruis kunnen de rookafvoer volledig blokkeren.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 07: Pricing Section (Modern Conversion Tiers) -->
+      <section id="tarieven" class="py-16 lg:py-24 bg-surface-container-low border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="text-center max-w-2xl mx-auto flex flex-col gap-gutter-sm">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-sky-container text-on-sky-container font-label text-label-sm mx-auto" data-design-text-token="label-sm">
+              <span>Transparante prijzen</span>
+            </span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Onze tarieven voor schoorsteenonderhoud
+            </h2>
+            <p class="font-body text-body-lg text-on-surface-variant text-balance" data-design-text-token="body-lg">
+              Duidelijke vanaf-prijzen zonder verrassingen. Kies het pakket dat bij uw woning past.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Tier 01 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-outline-variant rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Basisdienst</span>
+                </header>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Schoorsteenvegen</h3>
+                <div class="bg-surface-container-low border border-outline-variant rounded-md px-gutter-md py-3 flex items-center gap-1.5">
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">vanaf</span>
+                  <span class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface tabular-nums" data-design-text-token="display-lg">€ 75</span>
+                </div>
+                <ul class="flex flex-col gap-gutter-sm pt-2">
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-success text-[20px] mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                    <span>Volledige veegbeurt.</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-success text-[20px] mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                    <span>Werkzone zorgvuldig afgedekt.</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-success text-[20px] mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                    <span>Veegattest indien van toepassing.</span>
+                  </li>
+                </ul>
+              </div>
+              <footer>
+                <button type="button" onclick="openQuoteModal(&#39;Schoorsteenvegen&#39;)" class="w-full inline-flex items-center justify-center px-gutter-lg py-4 rounded bg-primary text-on-primary font-label text-label-lg hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                  <span data-design-text-token="label-lg">AFSPRAAK MAKEN</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Tier 02 (Highlighted Royal Blue Top Banner) -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border-2 border-royal rounded-lg overflow-hidden flex flex-col justify-between h-full shadow-lg">
+              <div>
+                <div class="bg-royal text-on-royal px-gutter-xl py-2.5 flex items-center justify-between gap-2">
+                  <span class="font-label text-label-sm uppercase tracking-wider" data-design-text-token="label-sm">Veegbeurt &amp; controle</span>
+                  <span class="px-2 py-0.5 rounded bg-sky-container text-on-sky-container font-label text-label-sm" data-design-text-token="label-sm">Meest gekozen</span>
+                </div>
+                <div class="p-gutter-xl flex flex-col gap-gutter-md">
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Vegen + Inspectie</h3>
+                  <div class="bg-sky-container border border-outline-variant rounded-md px-gutter-md py-3 flex items-center gap-1.5">
+                    <span class="font-body text-body-sm text-on-sky-container" data-design-text-token="body-sm">vanaf</span>
+                    <span class="font-headline text-display-lg-mobile md:text-display-lg text-on-sky-container tabular-nums" data-design-text-token="display-lg">€ 200</span>
+                  </div>
+                  <ul class="flex flex-col gap-gutter-sm pt-2">
+                    <li class="flex items-start gap-gutter-sm font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                      <span class="material-symbols-outlined text-success text-[20px] mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                      <span>Alles van de basisdienst.</span>
+                    </li>
+                    <li class="flex items-start gap-gutter-sm font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                      <span class="material-symbols-outlined text-success text-[20px] mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                      <span>Inspectie van het rookkanaal.</span>
+                    </li>
+                    <li class="flex items-start gap-gutter-sm font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                      <span class="material-symbols-outlined text-success text-[20px] mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                      <span>Fotorapportage indien beschikbaar.</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <footer class="px-gutter-xl pb-gutter-xl">
+                <button type="button" onclick="openQuoteModal(&#39;Schoorsteenvegen&#39;, { inspectie: true })" class="w-full inline-flex items-center justify-center px-gutter-lg py-4 rounded bg-primary text-on-primary font-label text-label-lg hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                  <span data-design-text-token="label-lg">AFSPRAAK MAKEN</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Tier 03 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-outline-variant rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Compleet onderhoud</span>
+                </header>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Vegen + Inspectie + Goten</h3>
+                <div class="bg-surface-container-low border border-outline-variant rounded-md px-gutter-md py-3 flex items-center gap-1.5">
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">vanaf</span>
+                  <span class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface tabular-nums" data-design-text-token="display-lg">€ 245</span>
+                </div>
+                <ul class="flex flex-col gap-gutter-sm pt-2">
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-success text-[20px] mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                    <span>Alles van de inspectiedienst.</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-success text-[20px] mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                    <span>Dakgoten reinigen.</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-success text-[20px] mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                    <span>Bladeren en vuil verwijderen.</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-success text-[20px] mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                    <span>Spoeling indien inbegrepen in de dienst.</span>
+                  </li>
+                </ul>
+              </div>
+              <footer>
+                <button type="button" onclick="openQuoteModal(&#39;Schoorsteenvegen&#39;, { inspectie: true, dakgoten: true })" class="w-full inline-flex items-center justify-center px-gutter-lg py-4 rounded bg-primary text-on-primary font-label text-label-lg hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                  <span data-design-text-token="label-lg">AFSPRAAK MAKEN</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 08: Verified Customer Reviews (Trustpilot 4,9 uit 214 reviews) -->
+      <section id="reviews" class="py-16 lg:py-24 bg-surface border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xl">
+          <!-- Trustpilot Summary Bar -->
+          <div class="bg-ink text-on-ink rounded-lg p-gutter-lg sm:p-gutter-xl flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-2">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-ink" data-design-text-token="headline-lg">
+                Wat onze klanten over ons zeggen
+              </h2>
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <div class="flex items-center text-ember" aria-hidden="true">
+                  <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </div>
+                <span class="font-label text-label-lg text-on-ink tabular-nums" data-design-text-token="label-lg">4,9 / 5</span>
+                <span class="font-body text-body-md text-ink-muted tabular-nums" data-design-text-token="body-md">· Gebaseerd op 214 Trustpilot reviews</span>
+              </div>
+            </div>
+
+            <a href="#reviews" class="inline-flex items-center justify-center gap-1.5 px-gutter-lg py-3 rounded bg-ink-surface border border-ink-muted/30 font-label text-label-md text-on-ink hover:opacity-90 shrink-0" data-design-text-token="label-md">
+              <span>Bekijk alle reviews</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center text-ember" aria-label="5 van 5 sterren">
+                    <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  </div>
+                  <span class="font-label text-label-sm text-success">Geverifieerd</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                  &#34;Zeer stipte vakman over de vloer gehad voor onze houtkachel. Alles rond de haard werd netjes afgedekt en we kregen meteen het veegattest voor onze verzekering.&#34;
+                </p>
+              </div>
+              <header class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Marc V. · Gent</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">18 nov 2026</p>
+              </header>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center text-ember" aria-label="5 van 5 sterren">
+                    <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  </div>
+                  <span class="font-label text-label-sm text-success">Geverifieerd</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                  &#34;We combineerden het schoorsteenvegen met het reinigen van de dakgoten. Snelle afspraak via het formulier, vriendelijke uitleg en geen enkel vuil achtergelaten.&#34;
+                </p>
+              </div>
+              <header class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Annelies D. · Leuven</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">04 nov 2026</p>
+              </header>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center text-ember" aria-label="5 van 5 sterren">
+                    <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  </div>
+                  <span class="font-label text-label-sm text-success">Geverifieerd</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                  &#34;Onze schouw had last van vochtplekken en slechte trek. Na het vegen en de inspectie wisten we meteen wat er aan het loodwerk scheelde. Zeer professioneel.&#34;
+                </p>
+              </div>
+              <header class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Koenraad P. · Mechelen</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">27 okt 2026</p>
+              </header>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 09: About / Regional Craftsmanship -->
+      <section id="over-ons" class="py-16 lg:py-24 bg-surface-container-low border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5">
+            <div class="rounded-lg overflow-hidden border border-outline-variant bg-surface shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJm2SSEXeI736zoblJ8TVLDL617zbP19-X96UV1rqw3UAai75Se2h6569isthRkjbrEyRHZTt-og5Rg_cCzOtb5ifmrvoVCU96PmHKETw12SuP4ojCOYWTcj_llHex23or940QdybaXIuvGsl_I_nJZMlxkeHXYqGFWVDa27d9LHBCZbooyYREBFyifrLqfqMc9pmbhYmT5x6XVI9Gap5gOVOso2r2b8Qj7X1P_w5-foMU7Z-cr3HqnecWJA" alt="Ervaren vakman van Dak Schouw Vriendt bij een Belgische bakstenen schouw" class="w-full aspect-[4/3] object-cover">
+              <div class="p-gutter-md bg-royal text-on-royal flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-md" data-design-text-token="label-md">Ervaren vakmensen uit uw regio</span>
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-md">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Vakmanschap uit uw regio, met oog voor uw woning.
+            </h2>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Dak Schouw Vriendt is uw gevestigde partner voor schoorsteenonderhoud en dakwerken in België. Onze vakmensen combineren grondig schoorsteenvegen met echte kennis van pannen, leien, loodwerk en dakgoten.
+            </p>
+            <p class="font-title text-title-md text-on-surface bg-surface border-l-4 border-royal rounded-r px-gutter-md py-3 w-full" data-design-text-token="title-md">
+              &#34;Geen rommel, proper gewerkt en duidelijke afspraken.&#34;
+            </p>
+
+            <!-- 2x2 Roofing & Chimney Specialties Grid -->
+            <div class="w-full pt-2 grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <div class="bg-surface border border-outline-variant rounded-md p-3.5 flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-royal text-[20px]" aria-hidden="true">water_drop</span>
+                <span class="font-label text-label-md text-on-surface">Daklekkage herstellen</span>
+              </div>
+              <div class="bg-surface border border-outline-variant rounded-md p-3.5 flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-royal text-[20px]" aria-hidden="true">roofing</span>
+                <span class="font-label text-label-md text-on-surface">Dak vernieuwen &amp; isoleren</span>
+              </div>
+              <div class="bg-surface border border-outline-variant rounded-md p-3.5 flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-royal text-[20px]" aria-hidden="true">construction</span>
+                <span class="font-label text-label-md text-on-surface">Schoorsteen voegen &amp; Flexim</span>
+              </div>
+              <div class="bg-surface border border-outline-variant rounded-md p-3.5 flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-royal text-[20px]" aria-hidden="true">home_repair_service</span>
+                <span class="font-label text-label-md text-on-surface">Dakgoot lekkage &amp; herstel</span>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <button type="button" onclick="openQuoteModal(&#39;Schoorsteenvegen&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-primary text-on-primary font-label text-label-lg hover:opacity-95 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Afspraak maken</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 10: FAQ Accordion (2-Column Modern Split) -->
+      <section id="faq" class="py-16 lg:py-24 bg-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Left Intro Column -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              Veelgestelde vragen over schoorsteenvegen
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Duidelijke antwoorden op de meest gestelde vragen van Belgische woningeigenaars.
+            </p>
+            <div class="bg-sky-container text-on-sky-container border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+              <p class="font-title text-title-md">Klaar om uw schoorsteen te laten vegen?</p>
+              <p class="font-body text-body-sm">Plan uw afspraak in minder dan een minuut en ontvang uw bevestiging per mail.</p>
+              <button type="button" onclick="openQuoteModal(&#39;Schoorsteenvegen&#39;)" class="mt-1 inline-flex items-center justify-center px-gutter-md py-3 rounded bg-primary text-on-primary font-label text-label-md hover:opacity-95">
+                Afspraak maken
+              </button>
+            </div>
+          </div>
+
+          <!-- Right 10-Question Accordion Column -->
+          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="lg:col-span-8 flex flex-col gap-gutter-sm">
+            <details name="faq-home" open class="group bg-surface-container-low border border-outline-variant rounded-md">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none font-title text-title-md text-on-surface rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="title-md">1. Hoe vaak moet ik mijn schoorsteen laten vegen?</span>
+                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-3 border-t border-outline-variant">
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Voor een houtkachel, open haard, pelletkachel of mazoutketel raden we minstens één veegbeurt per jaar aan. Stookt u zeer intensief, dan kan een tweede controle aangewezen zijn.</p>
+              </div>
+            </details>
+
+            <details name="faq-home" class="group bg-surface-container-low border border-outline-variant rounded-md">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none font-title text-title-md text-on-surface rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="title-md">2. Krijg ik na het vegen een officieel attest?</span>
+                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-3 border-t border-outline-variant">
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Ja, indien van toepassing ontvangt u na afloop van de werken een officieel veegattest dat u kan voorleggen aan uw brandverzekeraar of verhuurder.</p>
+              </div>
+            </details>
+
+            <details name="faq-home" class="group bg-surface-container-low border border-outline-variant rounded-md">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none font-title text-title-md text-on-surface rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="title-md">3. Is schoorsteenvegen verplicht voor mijn verzekering?</span>
+                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-3 border-t border-outline-variant">
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Veel Belgische brandverzekeringen nemen een onderhoudsverplichting op in de polisvoorwaarden. Bij schade kan uw verzekeraar vragen naar een geldig onderhoudsbewijs of veegattest.</p>
+              </div>
+            </details>
+
+            <details name="faq-home" class="group bg-surface-container-low border border-outline-variant rounded-md">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none font-title text-title-md text-on-surface rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="title-md">4. Kan een schoorsteen ook gereinigd worden bij een pelletkachel?</span>
+                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-3 border-t border-outline-variant">
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Zeker. Onze vakmensen reinigen ook het rookkanaal van pelletkachels en houden rekening met de fijnere afvoerbuizen.</p>
+              </div>
+            </details>
+
+            <details name="faq-home" class="group bg-surface-container-low border border-outline-variant rounded-md">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none font-title text-title-md text-on-surface rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="title-md">5. Moet ik thuis zijn tijdens de afspraak?</span>
+                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-3 border-t border-outline-variant">
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Ja, we hebben toegang nodig tot de ruimte waar de haard of kachel staat en indien nodig tot het dak. U hoeft dus enkel tijdens het afgesproken tijdslot aanwezig te zijn.</p>
+              </div>
+            </details>
+
+            <details name="faq-home" class="group bg-surface-container-low border border-outline-variant rounded-md">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none font-title text-title-md text-on-surface rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="title-md">6. Hoe lang duurt een schoorsteenveegbeurt?</span>
+                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-3 border-t border-outline-variant">
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Een standaard veegbeurt duurt gemiddeld 30 tot 45 minuten, inclusief het zorgvuldig afdekken en proper opruimen van de werkzone.</p>
+              </div>
+            </details>
+
+            <details name="faq-home" class="group bg-surface-container-low border border-outline-variant rounded-md">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none font-title text-title-md text-on-surface rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="title-md">7. Hoe kan ik een afspraak maken?</span>
+                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-3 border-t border-outline-variant">
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Klik op een knop &#34;Afspraak maken&#34; op deze pagina en vul de korte stappen in. U ontvangt vervolgens een bevestiging met uw datum per mail.</p>
+              </div>
+            </details>
+
+            <details name="faq-home" class="group bg-surface-container-low border border-outline-variant rounded-md">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none font-title text-title-md text-on-surface rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="title-md">8. Welke betaalmogelijkheden zijn beschikbaar?</span>
+                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-3 border-t border-outline-variant">
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Na uitvoering van de werken ontvangt u een duidelijke factuur. U kan ter plaatse betalen via Bancontact/Payconiq of na ontvangst via overschrijving.</p>
+              </div>
+            </details>
+
+            <details name="faq-home" class="group bg-surface-container-low border border-outline-variant rounded-md">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none font-title text-title-md text-on-surface rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="title-md">9. Reinigen jullie ook dakgoten?</span>
+                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-3 border-t border-outline-variant">
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Ja, u kan het reinigen van uw dakgoten meteen mee inplannen in uw afspraak (va. € 45 extra) of kiezen voor het totaalpakket.</p>
+              </div>
+            </details>
+
+            <details name="faq-home" class="group bg-surface-container-low border border-outline-variant rounded-md">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none font-title text-title-md text-on-surface rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="title-md">10. In welke gemeenten zijn jullie actief?</span>
+                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-3 border-t border-outline-variant">
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Onze vakmensen zijn actief in heel Vlaanderen en Brussel, waaronder Antwerpen, Gent, Leuven, Brugge, Hasselt, Mechelen en alle omliggende gemeenten.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 11: Final CTA Banner -->
+      <section class="bg-ink text-on-ink py-16 lg:py-24 border-b border-ink-surface">
+        <div class="max-w-4xl mx-auto px-gutter-md lg:px-gutter-lg text-center flex flex-col items-center gap-gutter-lg">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-sky-container text-on-sky-container font-label text-label-sm" data-design-text-token="label-sm">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">local_fire_department</span>
+            <span>Stookseizoen geopend</span>
+          </span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-ink text-balance" data-design-text-token="headline-lg">
+            Wacht niet tot het stookseizoen begint. Plan uw afspraak vandaag.
+          </h2>
+          <p class="font-body text-body-lg text-ink-muted max-w-2xl text-pretty" data-design-text-token="body-lg">
+            Voorkom onnodige risico&#39;s en laat uw schoorsteen tijdig onderhouden.
+          </p>
+          <button type="button" onclick="openQuoteModal(&#39;Schoorsteenvegen&#39;)" class="btn-shimmer inline-flex items-center justify-center gap-gutter-sm px-8 py-4 rounded bg-primary text-on-primary font-label text-label-lg hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-ink">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-lg">DIRECT AFSPRAAK MAKEN</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- SECTION 12: Footer -->
+    <footer id="footer-contact" class="bg-ink text-on-ink pt-14 pb-24 md:pb-12">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-12 border-b border-ink-surface">
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-headline text-title-lg text-on-ink" data-design-text-token="title-lg">Dak Schouw Vriendt</span>
+          <p class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">
+            Ervaren vakmensen voor schoorsteenonderhoud en dakwerken in Vlaanderen en Brussel.
+          </p>
+          <ul class="flex flex-col gap-1 font-body text-body-sm text-on-ink-surface pt-2">
+            <li>KBO: BE 0842.915.320</li>
+            <li>Industrielaan 48, 2800 Mechelen</li>
+            <li>Werkgebied: Heel Vlaanderen &amp; Brussel</li>
+            <li>E-mail: info@dakschouwvriendt.be</li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-ink" data-design-text-token="title-md">Schoorsteen</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-ink-muted">
+            <li><a href="#tarieven" class="hover:text-on-ink">Schoorsteenvegen</a></li>
+            <li><a href="#diagnose" class="hover:text-on-ink">Wanneer is uw schoorsteen onveilig?</a></li>
+            <li><a href="#over-ons" class="hover:text-on-ink">Schoorsteen voegen</a></li>
+            <li><a href="#over-ons" class="hover:text-on-ink">Flexim Dakmortel</a></li>
+            <li><a href="#over-ons" class="hover:text-on-ink">Impregneren schoorsteen &amp; dak</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-ink" data-design-text-token="title-md">Dakwerken</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-ink-muted">
+            <li><a href="#over-ons" class="hover:text-on-ink">Daklekkage herstellen</a></li>
+            <li><a href="#over-ons" class="hover:text-on-ink">Dak vernieuwen</a></li>
+            <li><a href="#over-ons" class="hover:text-on-ink">Dakisoleren</a></li>
+            <li><a href="#over-ons" class="hover:text-on-ink">Dakgoot lekkage</a></li>
+            <li><a href="#tarieven" class="hover:text-on-ink">Tarieven</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-ink" data-design-text-token="title-md">Informatie</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-ink-muted">
+            <li><a href="#reviews" class="hover:text-on-ink">Klantreviews</a></li>
+            <li><a href="#faq" class="hover:text-on-ink">Veelgestelde vragen</a></li>
+            <li><a href="#footer-contact" class="hover:text-on-ink">Privacybeleid</a></li>
+            <li><a href="#footer-contact" class="hover:text-on-ink">Cookiebeleid</a></li>
+            <li><a href="#footer-contact" class="hover:text-on-ink">Algemene voorwaarden</a></li>
+            <li><a href="#footer-contact" class="hover:text-on-ink">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg pt-6 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">
+          © 2026 Dak Schouw Vriendt. Alle rechten voorbehouden.
+        </p>
+        <button type="button" onclick="openQuoteModal(&#39;Schoorsteenvegen&#39;)" class="font-label text-label-md text-ember hover:underline" data-design-text-token="label-md">
+          Afspraak maken →
+        </button>
+      </div>
+    </footer>
+
+    <!-- SECTION 13: Mobile Sticky Bottom CTA -->
+    <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-surface border-t border-outline-variant p-3 shadow-lg">
+      <button type="button" onclick="openQuoteModal(&#39;Schoorsteenvegen&#39;)" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-primary text-on-primary font-label text-label-lg">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
+        <span data-design-text-token="label-lg">DIRECT AFSPRAAK MAKEN</span>
+      </button>
+    </div>
+
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <dialog id="mobile-nav-drawer" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" aria-labelledby="mobile-nav-title" class="w-full max-w-sm ml-auto mr-0 my-0 min-h-[1024px] bg-surface text-on-surface border-l border-outline-variant p-0 shadow-2xl backdrop:bg-ink/70" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <header class="flex items-center justify-between p-gutter-lg border-b border-outline-variant">
+      <h2 id="mobile-nav-title" class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Dak Schouw Vriendt</h2>
+      <button type="button" onclick="document.getElementById(&#39;mobile-nav-drawer&#39;).close()" aria-label="Sluit menu" class="inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container-low text-on-surface border border-outline-variant">
+        <span class="material-symbols-outlined text-[20px]">close</span>
+      </button>
+    </header>
+    <nav class="p-gutter-lg flex flex-col gap-gutter-sm">
+      <a href="#" onclick="document.getElementById(&#39;mobile-nav-drawer&#39;).close()" class="py-2.5 font-label text-label-lg text-royal border-b border-outline-variant">Home</a>
+      <a href="#tarieven" onclick="document.getElementById(&#39;mobile-nav-drawer&#39;).close()" class="py-2.5 font-label text-label-lg text-on-surface border-b border-outline-variant">Schoorsteenvegen &amp; Tarieven</a>
+      <a href="#diagnose" onclick="document.getElementById(&#39;mobile-nav-drawer&#39;).close()" class="py-2.5 font-label text-label-lg text-on-surface border-b border-outline-variant">Wanneer is uw schoorsteen onveilig?</a>
+      <a href="#over-ons" onclick="document.getElementById(&#39;mobile-nav-drawer&#39;).close()" class="py-2.5 font-label text-label-lg text-on-surface border-b border-outline-variant">Dakwerken &amp; Over ons</a>
+      <a href="#reviews" onclick="document.getElementById(&#39;mobile-nav-drawer&#39;).close()" class="py-2.5 font-label text-label-lg text-on-surface border-b border-outline-variant">Reviews</a>
+      <a href="#faq" onclick="document.getElementById(&#39;mobile-nav-drawer&#39;).close()" class="py-2.5 font-label text-label-lg text-on-surface border-b border-outline-variant">Veelgestelde vragen</a>
+      <div class="pt-4">
+        <button type="button" onclick="document.getElementById(&#39;mobile-nav-drawer&#39;).close(); openQuoteModal(&#39;Schoorsteenvegen&#39;)" class="w-full py-3.5 rounded bg-primary text-on-primary font-label text-label-lg">
+          DIRECT AFSPRAAK MAKEN
+        </button>
+      </div>
+    </nav>
+  </dialog>
+
+  <!-- GLOBAL MULTI-STEP APPOINTMENT MODAL (QuoteModal) -->
+  <dialog id="quote-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="quote-modal-title" aria-describedby="quote-modal-desc" class="w-[94vw] max-w-xl rounded-lg bg-surface text-on-surface border border-outline-variant p-0 shadow-2xl backdrop:bg-ink/75 m-auto">
+    <header class="flex items-start justify-between gap-gutter-md p-gutter-lg border-b border-outline-variant bg-surface-container-low">
+      <div class="flex flex-col gap-1">
+        <h2 id="quote-modal-title" class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Afspraak maken</h2>
+        <p id="quote-modal-desc" class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Stap 1 van 5 · Kies uw gewenste dienst</p>
+      </div>
+      <button type="button" onclick="closeQuoteModal()" aria-label="Sluit venster" class="inline-flex items-center justify-center w-9 h-9 rounded bg-surface border border-outline-variant text-on-surface hover:bg-surface-container">
+        <span class="material-symbols-outlined text-[20px]">close</span>
+      </button>
+    </header>
+
+    <div class="p-gutter-lg">
+      <div id="qm-step-1" class="flex flex-col gap-gutter-sm">
+        <p class="font-title text-title-md text-on-surface mb-1">Waarmee kunnen onze vakmensen u helpen?</p>
+        <div class="flex flex-col gap-gutter-sm" id="qm-service-options">
+          <button type="button" data-service="Schoorsteenvegen" onclick="selectService(&#39;Schoorsteenvegen&#39;)" class="qm-opt text-left p-gutter-md rounded-md border border-outline-variant bg-surface-container-low hover:border-royal flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-md text-on-surface">Schoorsteenvegen</span>
+            <span class="font-label text-label-md text-primary tabular-nums">va. € 75</span>
+          </button>
+          <button type="button" data-service="Schoorsteenrenovatie / inspectie" onclick="selectService(&#39;Schoorsteenrenovatie / inspectie&#39;)" class="qm-opt text-left p-gutter-md rounded-md border border-outline-variant bg-surface-container-low hover:border-royal flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-md text-on-surface">Schoorsteenrenovatie / inspectie</span>
+          </button>
+          <button type="button" data-service="Daklekkage herstellen" onclick="selectService(&#39;Daklekkage herstellen&#39;)" class="qm-opt text-left p-gutter-md rounded-md border border-outline-variant bg-surface-container-low hover:border-royal flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-md text-on-surface">Daklekkage herstellen</span>
+          </button>
+          <button type="button" data-service="Dakgoot lekkage / herstel" onclick="selectService(&#39;Dakgoot lekkage / herstel&#39;)" class="qm-opt text-left p-gutter-md rounded-md border border-outline-variant bg-surface-container-low hover:border-royal flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-md text-on-surface">Dakgoot lekkage / herstel</span>
+          </button>
+          <button type="button" data-service="Iets anders" onclick="selectService(&#39;Iets anders&#39;)" class="qm-opt text-left p-gutter-md rounded-md border border-outline-variant bg-surface-container-low hover:border-royal flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-md text-on-surface">Iets anders</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="qm-step-2" hidden class="flex flex-col gap-gutter-sm">
+        <p class="font-title text-title-md text-on-surface mb-1">Welk type toestel of brandstof gebruikt u?</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm" id="qm-fuel-options">
+          <button type="button" data-fuel="Houtkachel of open haard" onclick="selectFuel(&#39;Houtkachel of open haard&#39;)" class="qm-fuel text-left p-gutter-md rounded-md border border-outline-variant bg-surface-container-low hover:border-royal font-title text-title-md text-on-surface">Houtkachel of open haard</button>
+          <button type="button" data-fuel="Pelletkachel" onclick="selectFuel(&#39;Pelletkachel&#39;)" class="qm-fuel text-left p-gutter-md rounded-md border border-outline-variant bg-surface-container-low hover:border-royal font-title text-title-md text-on-surface">Pelletkachel</button>
+          <button type="button" data-fuel="Gasketel" onclick="selectFuel(&#39;Gasketel&#39;)" class="qm-fuel text-left p-gutter-md rounded-md border border-outline-variant bg-surface-container-low hover:border-royal font-title text-title-md text-on-surface">Gasketel</button>
+          <button type="button" data-fuel="Stookolie / Mazout" onclick="selectFuel(&#39;Stookolie / Mazout&#39;)" class="qm-fuel text-left p-gutter-md rounded-md border border-outline-variant bg-surface-container-low hover:border-royal font-title text-title-md text-on-surface">Stookolie / Mazout</button>
+        </div>
+      </div>
+
+      <div id="qm-step-3" hidden class="flex flex-col gap-gutter-sm">
+        <p class="font-title text-title-md text-on-surface mb-1">Wanneer werd de schoorsteen het laatst geveegd?</p>
+        <div class="flex flex-col gap-gutter-sm" id="qm-last-options">
+          <button type="button" data-last="Langer dan 1 jaar geleden" onclick="selectLastSweep(&#39;Langer dan 1 jaar geleden&#39;)" class="qm-last text-left p-gutter-md rounded-md border border-outline-variant bg-surface-container-low hover:border-royal font-title text-title-md text-on-surface">Langer dan 1 jaar geleden</button>
+          <button type="button" data-last="Weet ik niet / pas verhuisd" onclick="selectLastSweep(&#39;Weet ik niet / pas verhuisd&#39;)" class="qm-last text-left p-gutter-md rounded-md border border-outline-variant bg-surface-container-low hover:border-royal font-title text-title-md text-on-surface">Weet ik niet / pas verhuisd</button>
+          <button type="button" data-last="Minder dan 1 jaar geleden" onclick="selectLastSweep(&#39;Minder dan 1 jaar geleden&#39;)" class="qm-last text-left p-gutter-md rounded-md border border-outline-variant bg-surface-container-low hover:border-royal font-title text-title-md text-on-surface">Minder dan 1 jaar geleden</button>
+        </div>
+      </div>
+
+      <div id="qm-step-4" hidden class="flex flex-col gap-gutter-md">
+        <p class="font-title text-title-md text-on-surface">Wilt u meteen extra onderhoud combineren?</p>
+        <label class="flex items-start gap-gutter-md p-gutter-md rounded-md border border-outline-variant bg-surface-container-low cursor-pointer">
+          <input id="qm-addon-goten" type="checkbox" class="mt-1 rounded border-outline text-primary focus:ring-primary">
+          <span class="flex flex-col">
+            <span class="font-title text-title-md text-on-surface">Dakgoten laten reinigen <span class="text-primary tabular-nums">(va. € 45)</span></span>
+            <span class="font-body text-body-sm text-on-surface-variant">Bladeren en vuil verwijderen terwijl de vakman ter plaatse is.</span>
+          </span>
+        </label>
+        <label class="flex items-start gap-gutter-md p-gutter-md rounded-md border border-outline-variant bg-surface-container-low cursor-pointer">
+          <input id="qm-addon-inspectie" type="checkbox" class="mt-1 rounded border-outline text-primary focus:ring-primary">
+          <span class="flex flex-col">
+            <span class="font-title text-title-md text-on-surface">Inspectie schouw en dak <span class="text-primary tabular-nums">(€ 125)</span></span>
+            <span class="font-body text-body-sm text-on-surface-variant">In combinatie met schoorsteenvegen of dakgoten.</span>
+          </span>
+        </label>
+      </div>
+
+      <form id="qm-step-5" hidden onsubmit="submitQuoteForm(event)" class="flex flex-col gap-gutter-md">
+        <input type="text" name="website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+          <div>
+            <label for="qm-postcode" class="block font-label text-label-md text-on-surface mb-1">Postcode *</label>
+            <input id="qm-postcode" type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" required placeholder="bv. 9000" oninput="lookupBelgianPostcode(this.value)" class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+          </div>
+          <div class="sm:col-span-2">
+            <label for="qm-gemeente" class="block font-label text-label-md text-on-surface mb-1">Gemeente *</label>
+            <input id="qm-gemeente" type="text" required placeholder="bv. Gent" class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-6 gap-gutter-sm">
+          <div class="sm:col-span-4">
+            <label for="qm-straat" class="block font-label text-label-md text-on-surface mb-1">Straatnaam *</label>
+            <input id="qm-straat" type="text" required placeholder="Kerkstraat" class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+          </div>
+          <div class="sm:col-span-1">
+            <label for="qm-nr" class="block font-label text-label-md text-on-surface mb-1">Nr. *</label>
+            <input id="qm-nr" type="text" required placeholder="12" class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+          </div>
+          <div class="sm:col-span-1">
+            <label for="qm-bus" class="block font-label text-label-md text-on-surface mb-1">Bus</label>
+            <input id="qm-bus" type="text" placeholder="A" class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+          </div>
+        </div>
+
+        <div>
+          <label for="qm-naam" class="block font-label text-label-md text-on-surface mb-1">Volledige naam *</label>
+          <input id="qm-naam" type="text" required placeholder="Jan Peeters" class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+          <div>
+            <label for="qm-tel" class="block font-label text-label-md text-on-surface mb-1">Telefoonnummer *</label>
+            <input id="qm-tel" type="tel" required placeholder="0470 12 34 56" class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+          </div>
+          <div>
+            <label for="qm-email" class="block font-label text-label-md text-on-surface mb-1">E-mailadres *</label>
+            <input id="qm-email" type="email" required placeholder="jan@voorbeeld.be" class="w-full rounded border-outline-variant bg-surface text-on-surface font-body text-body-md focus:border-primary focus:ring-primary">
+          </div>
+        </div>
+
+        <button type="submit" class="mt-2 w-full py-3.5 rounded bg-primary text-on-primary font-label text-label-lg hover:opacity-95">
+          AFSPRAAK BEVESTIGEN
+        </button>
+      </form>
+
+      <div id="qm-step-6" hidden class="flex flex-col items-center text-center gap-gutter-md py-4">
+        <span class="w-16 h-16 rounded-full bg-success-container text-success flex items-center justify-center">
+          <span class="material-symbols-outlined text-[36px]" aria-hidden="true">check_circle</span>
+        </span>
+        <h3 class="font-headline text-headline-md text-on-surface">Aanvraag ontvangen!</h3>
+        <p class="font-body text-body-md text-on-surface-variant max-w-md">
+          Aanvraag ontvangen! U ontvangt binnen enkele minuten een datum per mail.
+        </p>
+        <div id="qm-summary" class="w-full text-left bg-surface-container-low border border-outline-variant rounded-md p-gutter-md font-body text-body-sm text-on-surface flex flex-col gap-1"></div>
+        <button type="button" onclick="closeQuoteModal()" class="px-gutter-lg py-3 rounded bg-primary text-on-primary font-label text-label-lg">
+          Sluiten
+        </button>
+      </div>
+    </div>
+
+    <footer id="qm-footer" class="flex items-center justify-between gap-gutter-md p-gutter-lg border-t border-outline-variant bg-surface-container-low">
+      <button id="qm-prev-btn" type="button" onclick="prevQuoteStep()" class="px-gutter-md py-2.5 rounded border border-outline-variant bg-surface text-on-surface font-label text-label-md">
+        Vorige
+      </button>
+      <div class="flex items-center gap-gutter-sm ml-auto">
+        <button id="qm-skip-addons-btn" hidden type="button" onclick="finishAddons(false)" class="px-gutter-md py-2.5 rounded border border-outline-variant bg-surface text-on-surface font-label text-label-md">
+          Nee, enkel vegen
+        </button>
+        <button id="qm-next-btn" type="button" onclick="nextQuoteStep()" class="px-gutter-lg py-2.5 rounded bg-primary text-on-primary font-label text-label-lg">
+          Volgende stap
+        </button>
+      </div>
+    </footer>
+  </dialog>
+
+  <script>
+    let heroSelectedService = 'Schoorsteenvegen';
+
+    function selectHeroService(svc) {
+      heroSelectedService = svc;
+      document.querySelectorAll('.hero-svc-btn').forEach(btn => {
+        const active = btn.dataset.heroService === svc;
+        btn.classList.toggle('border-2', active);
+        btn.classList.toggle('border-royal', active);
+        btn.classList.toggle('bg-sky-container', active);
+        btn.classList.toggle('border', !active);
+        btn.classList.toggle('border-outline-variant', !active);
+        btn.classList.toggle('bg-surface-container-low', !active);
+      });
+    }
+
+    function submitHeroQuickForm(event) {
+      event.preventDefault();
+      const postcode = document.getElementById('hero-postcode').value;
+      const email = document.getElementById('hero-email').value;
+      const addons = {
+        inspectie: heroSelectedService.includes('Inspectie'),
+        dakgoten: heroSelectedService.includes('Goten')
+      };
+      if (postcode) {
+        document.getElementById('qm-postcode').value = postcode;
+        lookupBelgianPostcode(postcode);
+      }
+      if (email) {
+        document.getElementById('qm-email').value = email;
+      }
+      openQuoteModal('Schoorsteenvegen', addons);
+      qmState.step = 2;
+      renderQuoteStep();
+    }
+
+    const qmState = {
+      step: 1,
+      service: 'Schoorsteenvegen',
+      fuel: 'Houtkachel of open haard',
+      lastSweep: 'Langer dan 1 jaar geleden',
+      goten: false,
+      inspectie: false
+    };
+
+    const stepLabels = {
+      1: 'Stap 1 van 5 · Dienst selecteren',
+      2: 'Stap 2 van 5 · Type brandstof / toestel',
+      3: 'Stap 3 van 5 · Laatste veegbeurt',
+      4: 'Stap 4 van 5 · Optionele extra’s',
+      5: 'Stap 5 van 5 · Contact & adresgegevens',
+      6: 'Bevestiging · Afspraak aangevraagd'
+    };
+
+    function openQuoteModal(defaultService, addons) {
+      qmState.service = defaultService || 'Schoorsteenvegen';
+      qmState.goten = Boolean(addons && addons.dakgoten);
+      qmState.inspectie = Boolean(addons && addons.inspectie);
+      document.getElementById('qm-addon-goten').checked = qmState.goten;
+      document.getElementById('qm-addon-inspectie').checked = qmState.inspectie;
+      qmState.step = 1;
+      renderQuoteStep();
+      document.getElementById('quote-modal').showModal();
+    }
+
+    function closeQuoteModal() {
+      document.getElementById('quote-modal').close();
+    }
+
+    function selectService(service) {
+      qmState.service = service;
+      renderQuoteStep();
+    }
+
+    function selectFuel(fuel) {
+      qmState.fuel = fuel;
+      renderQuoteStep();
+    }
+
+    function selectLastSweep(lastSweep) {
+      qmState.lastSweep = lastSweep;
+      renderQuoteStep();
+    }
+
+    function nextQuoteStep() {
+      if (qmState.step === 1) {
+        qmState.step = qmState.service === 'Schoorsteenvegen' ? 2 : 4;
+      } else if (qmState.step === 2) {
+        qmState.step = 3;
+      } else if (qmState.step === 3) {
+        qmState.step = 4;
+      } else if (qmState.step === 4) {
+        qmState.goten = document.getElementById('qm-addon-goten').checked;
+        qmState.inspectie = document.getElementById('qm-addon-inspectie').checked;
+        qmState.step = 5;
+      }
+      renderQuoteStep();
+    }
+
+    function finishAddons(keepExtras) {
+      if (!keepExtras) {
+        qmState.goten = false;
+        qmState.inspectie = false;
+        document.getElementById('qm-addon-goten').checked = false;
+        document.getElementById('qm-addon-inspectie').checked = false;
+      }
+      qmState.step = 5;
+      renderQuoteStep();
+    }
+
+    function prevQuoteStep() {
+      if (qmState.step === 5) {
+        qmState.step = 4;
+      } else if (qmState.step === 4) {
+        qmState.step = qmState.service === 'Schoorsteenvegen' ? 3 : 1;
+      } else if (qmState.step === 3) {
+        qmState.step = 2;
+      } else if (qmState.step === 2) {
+        qmState.step = 1;
+      }
+      renderQuoteStep();
+    }
+
+    function renderQuoteStep() {
+      for (let i = 1; i <= 6; i++) {
+        document.getElementById('qm-step-' + i).hidden = i !== qmState.step;
+      }
+      document.getElementById('quote-modal-desc').textContent = stepLabels[qmState.step];
+
+      document.querySelectorAll('.qm-opt').forEach(btn => {
+        const active = btn.dataset.service === qmState.service;
+        btn.classList.toggle('border-royal', active);
+        btn.classList.toggle('bg-sky-container', active);
+      });
+      document.querySelectorAll('.qm-fuel').forEach(btn => {
+        const active = btn.dataset.fuel === qmState.fuel;
+        btn.classList.toggle('border-royal', active);
+        btn.classList.toggle('bg-sky-container', active);
+      });
+      document.querySelectorAll('.qm-last').forEach(btn => {
+        const active = btn.dataset.last === qmState.lastSweep;
+        btn.classList.toggle('border-royal', active);
+        btn.classList.toggle('bg-sky-container', active);
+      });
+
+      const footer = document.getElementById('qm-footer');
+      const prevBtn = document.getElementById('qm-prev-btn');
+      const nextBtn = document.getElementById('qm-next-btn');
+      const skipBtn = document.getElementById('qm-skip-addons-btn');
+
+      footer.hidden = qmState.step === 6;
+      prevBtn.hidden = qmState.step === 1;
+      nextBtn.hidden = qmState.step === 5 || qmState.step === 6;
+      skipBtn.hidden = qmState.step !== 4;
+      nextBtn.textContent = qmState.step === 4 ? "Verder met extra's" : 'Volgende stap';
+    }
+
+    function lookupBelgianPostcode(code) {
+      if (!/^\d{4}$/.test(code)) return;
+      const fallback = { '9000': 'Gent', '3000': 'Leuven', '2000': 'Antwerpen', '2800': 'Mechelen', '8000': 'Brugge', '3500': 'Hasselt', '1000': 'Brussel' };
+      const gemeenteInput = document.getElementById('qm-gemeente');
+      if (fallback[code] && !gemeenteInput.value) {
+        gemeenteInput.value = fallback[code];
+      }
+      fetch('https://api.zippopotam.us/be/' + code)
+        .then(r => r.ok ? r.json() : null)
+        .then(data => {
+          if (data && data.places && data.places[0]) {
+            gemeenteInput.value = data.places[0]['place name'];
+          }
+        })
+        .catch(() => {});
+    }
+
+    function submitQuoteForm(event) {
+      event.preventDefault();
+      const summary = document.getElementById('qm-summary');
+      const extras = [];
+      if (document.getElementById('qm-addon-goten').checked) extras.push('Dakgoten reinigen (va. € 45)');
+      if (document.getElementById('qm-addon-inspectie').checked) extras.push('Inspectie schouw en dak (€ 125)');
+      const adres = [
+        document.getElementById('qm-straat').value,
+        document.getElementById('qm-nr').value,
+        document.getElementById('qm-bus').value ? 'bus ' + document.getElementById('qm-bus').value : ''
+      ].filter(Boolean).join(' ') + ', ' + document.getElementById('qm-postcode').value + ' ' + document.getElementById('qm-gemeente').value;
+
+      summary.innerHTML =
+        '<div><strong>Dienst:</strong> ' + qmState.service + (qmState.service === 'Schoorsteenvegen' ? ' (' + qmState.fuel + ')' : '') + '</div>' +
+        (extras.length ? '<div><strong>Extra’s:</strong> ' + extras.join(', ') + '</div>' : '') +
+        '<div><strong>Adres:</strong> ' + adres + '</div>';
+
+      qmState.step = 6;
+      renderQuoteStep();
+    }
+  </script>
+
+
+</body></html>

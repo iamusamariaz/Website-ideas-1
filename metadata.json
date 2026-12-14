@@ -1,0 +1,6 @@
+{
+  "name": "Dak Schouw Vriendt",
+  "description": "Snel & veilig schoorsteenvegen, inspectie en dakwerken in België. Vraag eenvoudig uw afspraak aan met officieel veegattest.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
